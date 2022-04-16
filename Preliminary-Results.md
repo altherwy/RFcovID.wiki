@@ -31,6 +31,8 @@ The following figure shows the **Gustav** model.
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Gustav model. 
 ![Gustav Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Gustav_s_params.png)
 
+Gustav model follows in the footsteps of Katja model; a measurable signal attenuation and phase shift in the transmitted signals and a negligible effect on the other s-parameters measurements.
+
 ***
 
 # Donna Model
@@ -39,6 +41,8 @@ The following figure shows the **Donna** model.
 
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Donna model. 
 ![Donna Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Donna_s_params.png)
+
+Donna model follows in the footsteps of Katja model; a measurable signal attenuation and phase shift in the transmitted signals and a negligible effect on the other s-parameters measurements.
 
 ***
 
@@ -50,6 +54,8 @@ The following figure shows the **Laura** model.
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Laura model. 
 ![Laura Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Laura_s_params.png)
 
+Laura model follows in the footsteps of Katja model; a measurable signal attenuation and phase shift in the transmitted signals and a negligible effect on the other s-parameters measurements.
+
 ***
 
 
@@ -60,23 +66,22 @@ The following figure shows the **Emma** model.
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Emma model. 
 ![Emma Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Emma_s_params.png)
 
+Of the adult human models, Emma shows the minimum attenuation and phase shift between healthy and pneumonia-infected lungs.
 ***
 
 
-# Child Model
+# Child and Baby Models
 The following figure shows the **Child** model.
 ![Child model](https://github.com/altherwy/RFcovID/blob/main/Models%20Figures/Child%20Full.png)
+
+The following figure shows the **Baby** model.
+![Baby model](https://github.com/altherwy/RFcovID/blob/main/Models%20Figures/Baby%20Full.png)
 
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Child model. 
 ![Child Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Child_s_params.png)
 
-***
-
-
-# Baby Model
-The following figure shows the **Baby** model.
-![Baby model](https://github.com/altherwy/RFcovID/blob/main/Models%20Figures/Baby%20Full.png)
-
 The following figure shows the difference in A and ϕ between the healthy and pneumonia-infected lungs of Baby model. 
 ![Baby Attenuation and Phase shift](https://github.com/altherwy/RFcovID/blob/main/Result%20Figures/Baby_s_params.png)
+
+Of all human models, however, Child and Baby models show the minimum signal attenuation and phase shift according to the figures above. The common theme between those two models is weight, height, and age. According to the table from the [Simulation Setup](https://github.com/altherwy/RFcovID/wiki/Simulation-Setup) page, they are the thinnest, shortest, and youngest of all models. Weight, Height, and Age are three of the factors affecting the size of the lungs. We believe that as the lungs become small physically, their effect on A and ϕ becomes small, as evident by the results of those two models.
 

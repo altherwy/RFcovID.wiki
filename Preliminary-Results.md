@@ -1,4 +1,4 @@
-Since we employ three antennas in the simulations, we measure the attenuation (A) and the wrapped phase shift (ϕ) at the three antennas. Specifically, we measure the {S11, S21, S12, S22, S13, S31, S32, S23, S33} parameters. In the results, we plotted the signal’s attenuation (A) and phase shift (ϕ) for healthy lungs against pneumonia-infected lungs. The signal we used in the simulation is a Gaussian signal.
+Since we employ three antennas in the [simulations](https://github.com/altherwy/RFcovID/wiki/Simulation-Setup), we measure the attenuation (A) and the wrapped phase shift (ϕ) at the three antennas. Specifically, we measure the {S11, S21, S12, S22, S13, S31, S32, S23, S33} parameters. In the results, we plotted the signal’s attenuation (A) and phase shift (ϕ) for healthy lungs against pneumonia-infected lungs. The signal we used in the simulation is a Gaussian signal.
 
 
 # Hugo Model

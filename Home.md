@@ -1,6 +1,11 @@
 Welcome to the RFcovID wiki!
 
-This wiki presents the complete summary of the feasibility study to determine whether or not we can detect Pneumonia-infected lungs through RF signals.
+This wiki presents the complete summary of the feasibility study to determine whether or not we can detect Pneumonia-infected lungs through RF signals (aka **RF Sensing**).
 
 # Introduction
 The emergence of COVID-19 as a global pandemic shed the light on lung infection diseases. One of the infections we were intrigued by is Pneumonia. Pneumonia is an inflammation of lung tissue affecting primarily alveoli (air sac) due to pathogen infections. We are interested in pneumonia because a lung infected by pneumonia suffers from fluids build up in the air sacs. We had developed a technique (called [SING](https://ieeexplore.ieee.org/document/9210001)) based on measuring the dielectric properties through the interaction between signals and water, we were intrigued to investigate how SING can be tuned to work on fluids that are a little bit different from water. We are also interested in pneumonia because it is one of the clinical hallmarks of COVID-19. We believe that the early detection of pneumonia development in lungs is a crucial factor in COVID-19 identification and prognosis.
+
+# Why RFcovID
+Currently, diagnosis of pneumonia is routinely conducted using chest radiograph or computed tomography (CT) scans. Unlike previous corona viruses, the use of CT scan, but not chest radiograph, enabled early detection of potential lung changes in COVID-19. CT imaging, however, suffers from the lack of the healthcare infrastructure in many countries to support a high number of scans. Also, since CT scanners could serve as a medium to spread COVID-19 between scanners’ users, the scanners are subjected to a strict cleaning practice to eliminate the possibility of contamination; however, such practice is money and time consuming.
+
+The limitations of CT scans promote the need for a non-invasive handy measuring tool that can realise the abnormality of lungs’ behaviour. This tool can be used to detect and monitor the development of pneumonia and COVID-19 in the lungs. Also, it can identify the degree of necessity for further medical assistance and CT imaging; thus, minimising wasteful use of resources. We believe such a tool can be realised through SING and - speaking broadly - RF Sensing. Thus, in this study we investigate the feasibility of using RF Sensing to detect pneumonia and laid the foundation for further studies in the future.
